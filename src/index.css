@@ -1,0 +1,50 @@
+@import url("//cdn.web-fonts.ge/fonts/bpg-arial-caps/css/bpg-arial-caps.min.css");
+@import url("//cdn.web-fonts.ge/fonts/bpg-arial/css/bpg-arial.min.css");
+@import url("//cdn.web-fonts.ge/fonts/arial-geo/css/arial-geo.min.css");
+
+@import url("//cdn.web-fonts.ge/fonts/bpg-algeti/css/bpg-algeti.min.css");
+
+@import "tailwindcss";
+
+@theme {
+  --font-big: "BPG Arial Caps", sans-serif;
+  --font-small: "BPG Arial", sans-serif;
+  --font-medium: "Arial GEO", sans-serif;
+  --color-primaty: #21272e;
+  --color-number: #617da1;
+  --color-text: #56585e;
+  --color-background: #eff2f9;
+  --color-input: #b8c0cc;
+  --color-outline: #1d1e20;
+}
+
+@layer utilities {
+  .bg-hero {
+    background-image: url("./assets/videos/bg_video.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 100dvh;
+  }
+  .bg-fix {
+    background-image: url("./assets/images/caffp_img_22.jpg");
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 100dvh;
+  }
+}
+
+@layer components {
+  .button {
+    @apply bg-primaty text-white tracking-wide text-lg font-medium py-3 px-5 rounded-2xl transition duration-300 ease-in-out cursor-pointer;
+  }
+  .input {
+    @apply w-full p-4 border border-input rounded-md outline-none focus:border-outline hover:border-outline transition duration-300 ease-in-out mb-6;
+  }
+}
+
+#root {
+  margin: 0 !important;
+  padding: 0px !important;
+  max-width: 100% !important;
+}
